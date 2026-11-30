@@ -1,0 +1,141 @@
+---
+title: Query Builder
+description: Build and execute parameterized MySQL queries from FiveM server scripts with the Lua Builder API.
+---
+
+## Setup
+
+Use an oxmysql build that includes `lib/Builder.lua` and the matching `queryBuilder` server export. The builder landed after v2.14.4 in [oxmysql#302](https://github.com/overextended/oxmysql/pull/302).
+
+Load the builder before your server scripts in your resource's `fxmanifest.lua`.
+
+```lua
+dependency 'oxmysql'
+
+server_scripts {
+    '@oxmysql/lib/Builder.lua',
+    'server.lua',
+}
+```
+
+If the resource also uses SQL functions such as `MySQL.query`, load `@oxmysql/lib/MySQL.lua` as well.
+
+## Read rows
+
+Start with `Builder.table(name)`. Use a dot for helpers such as `Builder.op.eq` and a colon for methods on a builder. Each chain method returns a new builder, so you can reuse a filtered query.
+
+```lua
+local op = Builder.op
+local activeUsers = Builder.table('users'):where(op.eq('active', true))
+
+local recent = activeUsers
+    :select({ 'id', 'username' })
+    :orderBy('last_seen', 'desc')
+    :limit(10)
+    :get()
+
+local user = activeUsers:where(op.eq('id', 42)):first()
+```
+
+The lookup for user 42 inherits the active filter and uses the default selection of all columns.
+
+| Method | Behavior |
+| --- | --- |
+| `:select(columns)` | Select a non-empty array of column names or expressions. Omit this method to select all columns. |
+| `:where(predicate)` | Add a filter. Repeated calls combine with `AND`. |
+| `:groupBy(column, ...)` | Group by one or more column names. Repeated calls append columns. |
+| `:orderBy(column, direction?)` | Sort by one column. Use `'asc'` (default) or `'desc'`. Call again to break ties. |
+| `:limit(n)` | Return at most `n` rows. Accepts non-negative safe integers, including zero. |
+| `:get(callback?)` | Return an array of rows, or an empty array when nothing matches. |
+| `:first(callback?)` | Return one row or `nil`. Caps the limit at one and preserves an explicit zero. |
+
+### Predicates
+
+Use `local op = Builder.op` to access the operators below. A column can be a name such as `'users.id'` or a `Builder.raw` expression. Values can be strings, booleans, or finite numbers.
+
+| Operator | Meaning |
+| --- | --- |
+| `op.eq(column, value)`, `op.ne(column, value)` | SQL `=` and `!=`. |
+| `op.gt(column, value)`, `op.gte(column, value)` | SQL `>` and `>=`. |
+| `op.lt(column, value)`, `op.lte(column, value)` | SQL `<` and `<=`. |
+| `op.like(column, pattern)` | Match a SQL `LIKE` pattern string, such as `'Alex%'`. |
+| `op.inArray(column, values)` | Match any value in the array. An empty array matches no rows. |
+| `op.isNull(column)`, `op.isNotNull(column)` | Test for SQL `NULL` or a non-null value. |
+| `op.allOf(predicate, ...)`, `op.anyOf(predicate, ...)` | Group one or more predicates with `AND` or `OR`, respectively. Groups can be nested. |
+
+### Expressions and aggregates
+
+Use `Builder.as(expression, alias)` to name a result column. It accepts a column name, a raw expression, or a function helper. Table and column names may be dot-qualified. Use a single unqualified name for an alias.
+
+`Builder.fn.count()` counts rows. `Builder.fn.count(column)` counts non-null values in a column. `Builder.fn.sum(column)` and `Builder.fn.max(column)` return the sum and maximum. You can select any of these aggregates directly or give it an alias.
+
+```lua
+local fn, op = Builder.fn, Builder.op
+
+local roster = Builder.table('users')
+    :select({ 'job', Builder.as(fn.count(), 'on_duty') })
+    :where(op.eq('active', true))
+    :where(op.anyOf(op.eq('job', 'police'), op.eq('job', 'ambulance')))
+    :groupBy('job')
+    :orderBy('on_duty', 'desc')
+    :get()
+```
+
+Wrap `Builder.fn.unixTimestamp(column)` in `Builder.as` when selecting a Unix timestamp. To include a SQL fragment in a selection, in `:where()`, or on the column side of a predicate, use `Builder.raw(sql, bindings?)`.
+
+```lua
+local user = Builder.table('users')
+    :select({ 'id', Builder.as(Builder.fn.unixTimestamp('last_seen'), 'last_seen_unix') })
+    :where(Builder.raw('LOWER(??) = LOWER(?)', { 'username', 'Alex' }))
+    :first()
+```
+
+Keep the SQL fragment in your code. Supply one binding per unquoted placeholder, in order. `?` binds a value and `??` quotes a column identifier. Pass literal question marks as bound values. Choose any table or column names supplied at runtime from an allowlist.
+
+## Write rows
+
+A row is a non-empty Lua table keyed by unqualified column names. Values can be strings, booleans, or finite numbers. Use `Builder.NULL` to write SQL `NULL`. Assigning `nil` omits the key in Lua. Array arguments, including batches of rows, must have consecutive integer keys starting at 1.
+
+| Method | Behavior | Result |
+| --- | --- | --- |
+| `:insert(rowOrRows, callback?)` | Insert one non-empty row or a non-empty array of rows with identical column names. | MySQL's insert ID. For a batch with generated IDs, this is the first generated ID. |
+| `:upsert(row, updateColumns, callback?)` | Insert one row. On a primary or unique key conflict, update the listed columns using values from that row. Supply a non-empty array of unique column names present in the row. | MySQL's insert ID, which can be zero. |
+| `:update(values, callback?)` | Set the given columns on matching rows. Supply at least one column. | Affected row count. |
+| `:delete(callback?)` | Delete matching rows. | Affected row count. |
+
+Start inserts and upserts directly from `Builder.table(name)`. Updates and deletes require `:where()` or an explicit `:allowAll()` for a table-wide operation. If you supply both, the filter still applies. The `:select()`, `:groupBy()`, `:orderBy()`, and `:limit()` methods apply only to reads.
+
+```lua
+-- users.id is an auto-increment primary key and users.identifier has a UNIQUE index.
+local users = Builder.table('users')
+local firstId = users:insert({
+    { identifier = 'license:abc', username = 'Alex' },
+    { identifier = 'license:def', username = 'Sam' },
+})
+
+local insertId = users:upsert(
+    { identifier = 'license:abc', username = 'Alexandra' },
+    { 'username' }
+)
+
+local updated = users:where(Builder.op.eq('id', firstId)):update({ last_seen = Builder.NULL })
+local deleted = Builder.table('sessions'):where(Builder.op.eq('revoked', true)):delete()
+```
+
+## Callbacks and errors
+
+All six execution methods accept an optional final callback. Without a callback, call the method directly in a server context that can yield. It awaits the result internally. Use `pcall` to catch errors from an awaited query.
+
+In callback mode, oxmysql logs execution errors by default. Add `mysql_option 'return_callback_errors'` to the consuming resource's `fxmanifest.lua` to receive execution errors as the second callback argument. Lua argument validation can raise an error before the query runs.
+
+```lua
+Builder.table('users'):where(Builder.op.eq('id', 42)):first(function(user, err)
+    if err then
+        print(err)
+    elseif user then
+        print(user.username)
+    end
+end)
+```
+
+To log execution times for builder queries, add `set mysql_builder_debug true` to `server.cfg`.
