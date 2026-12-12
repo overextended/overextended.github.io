@@ -177,6 +177,7 @@
   - [OxMySQL](/docs/oxmysql)
   - [Benchmark](/docs/oxmysql/benchmark)
   - [Placeholders](/docs/oxmysql/placeholders)
+  - [Query Builder](/docs/oxmysql/query-builder): Build and execute parameterized MySQL queries from FiveM server scripts with the Lua Builder API.
   - [Using the Debug UI](/docs/oxmysql/ui)
   - Functions
     - [insert](/docs/oxmysql/Functions/insert)

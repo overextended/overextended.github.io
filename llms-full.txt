@@ -3134,6 +3134,151 @@ If you wish to edit any of the UI elements you will need to download the *source
 </Callout>
 
 
+# Fivemanage (/docs/resources/fivemanage)
+
+
+
+<div
+  style="{
+  display: &#x22;grid&#x22;,
+  placeItems: &#x22;center&#x22;,
+}"
+>
+  <a
+    href="https://refer.fivemanage.com/overextended"
+    style="{
+    background: &#x22;no-repeat url('/static/fivemanage.png')&#x22;,
+    backgroundSize: &#x22;contain&#x22;,
+    fontSize: &#x22;3rem&#x22;,
+    fontWeight: &#x22;500&#x22;,
+    verticalAlign: &#x22;middle&#x22;,
+    paddingLeft: &#x22;2em&#x22;,
+  }"
+  >
+    {" "}
+
+    Fivemanage
+  </a>
+</div>
+
+Fivemanage is an all-in-one SaaS platform for communities looking to improve their workflow, offering a range of features to faciliate easier management
+and administration of your FiveM server. They offer fast and reliable content delivery - with full support for image, video, and audio files - and seamless
+logging to track player and server activity while ensuring dependable performance and security.
+
+Fivemanage integrates seamlessly into your FiveM server with native support via ox\_lib and oxmysql, or through their official FiveM SDK.
+
+They offer a generous free plan with enough storage to get you started, and a variety of paid plans designed for both small and large servers needing access to more storage and advanced feeatures.
+
+Get started with [Fivemanage](https://refer.fivemanage.com/overextended) today.
+
+
+# Resources (/docs/resources)
+
+
+
+
+
+<Cards>
+  {getPageTreePeers(source.getPageTree(), "/docs/resources").map((peer) => (
+      <Card key={peer.url} title={peer.name} href={peer.url}>
+        {peer.description}
+      </Card>
+    ))}
+</Cards>
+
+
+# Prism Host (/docs/resources/prism-host)
+
+
+
+<div
+  style="{
+  display: &#x22;grid&#x22;,
+  placeItems: &#x22;center&#x22;,
+}"
+>
+  <a
+    href="https://prism-host.com/overextended"
+    style="{
+    background: &#x22;no-repeat url('/static/prism.png') center&#x22;,
+    backgroundSize: &#x22;contain&#x22;,
+    fontWeight: &#x22;500&#x22;,
+    height: &#x22;4em&#x22;,
+    width: &#x22;100%&#x22;,
+  }"
+  />
+</div>
+
+Prism Host delivers performance-focused hosting without the inflated price tag. From game servers and VPS to dedicated hardware and web hosting, we build around fast hardware, practical pricing, and responsive support.
+
+Get started with [Prism Host](https://prism-host.com/overextended) today using the code `OVEREXTENDED` at checkout.
+
+
+# Tebex Creators (/docs/resources/tebex-creators)
+
+
+
+
+
+Creator codes allow Tebex stores to share revenue with other creators, giving a discount to the customer at the same time.
+We make these deals to advertise trusted creators who meet our criteria.
+
+* The creator is reputable and provides quality customer service.
+* The creator understands and respects [open source](https://opensource.org/) licenses.
+* Resources follow best practices and are highly configurable or source-available.
+
+You can apply a creator code at checkout under "Support A Creator".
+
+{CreatorCodes([
+  ["Andyyy", "https://andyyy.tebex.io/", "ox20", 20 , "/static/creators/andy.png"],
+  ["Berkie's Workshop", "https://berkie.tebex.io/", "ox10", 10 , "/static/creators/berkie.png"],
+  ["Dolu Mods", "https://dolu.tebex.io/", "overextended", 25 , "/static/creators/dolu.png"],
+  ["Electus Scripts", "https://store.electus-scripts.com/", "ox10", 10 , "/static/creators/electus.png"],
+  ["Loaf Scripts", "https://store.loaf-scripts.com/", "ox10", 10 , "/static/creators/loaf.png"],
+  ["OT Studios", "https://store.otstudios.net/ox", "ox10", 10 , "/static/creators/otstudios.png"],
+  ["Randolio Scripts", "https://randolio.tebex.io/", "OVEREXTENDED", 20 , "/static/creators/randolio.png"],
+  ["rcore", "https://store.rcore.cz/", "ox10", 10 , "/static/creators/rcore.png"],
+  ["Artwork Inventory", "https://artwork-inventory.tebex.io/", "ox10", 10 , "/static/creators/artworkInventory.gif"],
+  ["Renewed Scripts", "https://renewed.tebex.io/ox", "ox15", 15 , "/static/creators/renewed.png"],
+  ["Scuffed Labs", "https://scuffedlabs.com/", "overextended", 10, "/static/creators/scuffedlabs.png"],
+  ["RAHE Development", "https://rahe.tebex.io/", "ox10", 10, "/static/creators/rahe.png"],
+  ["Qwaly Scripts", "https://qwaly.dev/", "ox10", 10, "/static/creators/qwaly.png"],
+  ["Ehbw Scripts", "https://ehbw.tebex.io/", "ox10", 10, "/static/creators/ehbw.png"],
+  ["Lation Scripts", "https://lationscripts.com/", "ox10", 10, "/static/creators/lation.png"],
+  ["Fuksus", "https://resources.fuksus.com/", "OX15", 15, "/static/creators/fuksus.png"],
+  ["TeamsGG", "https://teamsgg.dev/", "ox10", 10, "/static/creators/teamsgg.png"],
+  ["MadCap Scripts", "https://madcap-scripts.tebex.io/", "ox10", 10, "/static/creators/madcap.png"],
+  ["Stevo Scripts", "https://store.stevoscripts.com/", "overextended", 10, "/static/creators/steve.png"],
+  ["Inferno Collection", "https://store.inferno-collection.com/", "ox7", 7, "/static/creators/inferno.png"]
+  ])}
+
+
+# Templates (/docs/resources/templates)
+
+
+
+We currently publish two templates for FiveM developers.
+
+## fxserver [#fxserver]
+
+This template is intended for developers looking to quickly install fxserver and create a monorepo for simple resource management.
+
+If you prefer to run fxserver in a container, look elsewhere.
+
+**[Browse repository](https://github.com/overextended/fxserver)**
+
+## fivem-ts [#fivem-ts]
+
+If you're looking to start creating resources with TypeScript but don't know what tools to use, settings to configure, or just hate having to setup new projects then we've got you covered.
+
+* Setup for working with our libraries (@overextended/core and @overextended/ox\_lib).
+* Uses [tsdown](https://tsdown.dev/) for fast build times and compatibility with a large [plugin](https://tsdown.dev/advanced/plugins) ecosystem.
+* Optionally scaffold a new webapp with [vite](https://vite.dev/guide/).
+* Fully configured for FiveM and FXServer.
+
+**[Browse repository](https://github.com/overextended/fivem-ts)**
+
+
 # TargetOptions (/docs/ox_target/TargetOptions)
 
 
@@ -3518,6 +3663,8 @@ Modify `fxmanifest.lua` for your resource, and add the following above any other
 server_script '@oxmysql/lib/MySQL.lua'
 ```
 
+To build queries with chained Lua methods, see the [Query Builder](./query-builder.mdx).
+
 ### JavaScript [#javascript]
 
 You can use raw exports, or install [our npm package](https://www.npmjs.com/package/@overextended/oxmysql) for intellisense and similar usage as Lua.
@@ -3575,6 +3722,202 @@ MySQL.scalar('SELECT `username` FROM `users` WHERE `identifier` = @identifier AN
 These are distinct from prepared statements which are handled by the MySQL server; you can use `MySQL.prepare` for more optimised and secure queries.
 
 
+# Query Builder (/docs/oxmysql/query-builder)
+
+
+
+## Setup [#setup]
+
+Use an oxmysql build after v2.14.4 that includes `lib/Builder.lua` and the matching `queryBuilder` server export (introduced in [oxmysql#302](https://github.com/overextended/oxmysql/pull/302) and updated in [oxmysql#303](https://github.com/overextended/oxmysql/pull/303)).
+
+Declare `oxmysql` as a dependency in your resource's `fxmanifest.lua`:
+
+```lua filename="fxmanifest.lua"
+dependency 'oxmysql'
+```
+
+Load the builder in your server script using [cfxlua-require](https://github.com/overextended/cfxlua-require) (also bundled with [ox\_lib](../ox_lib/Require/Shared.mdx)):
+
+```lua
+local Builder = require '@oxmysql.lib.Builder'
+```
+
+<Callout type="info">
+  `lib/Builder.lua` returns a module table and does not define a global `Builder`. Adding `'@oxmysql/lib/Builder.lua'` to `server_scripts` in `fxmanifest.lua` will not expose `Builder`.
+</Callout>
+
+If the resource also uses raw SQL functions such as `MySQL.query`, load `MySQL` with `local MySQL = require '@oxmysql.lib.MySQL'` or `server_script '@oxmysql/lib/MySQL.lua'`.
+
+## Read rows [#read-rows]
+
+Start with `Builder.table(name)`. Use dot syntax for helpers such as `Builder.op.eq` and colon syntax for methods on a builder. Each chain method returns a new immutable builder, so you can reuse a base query without mutating it.
+
+```lua
+local op = Builder.op
+local activeUsers = Builder.table('users'):where(op.eq('active', true))
+
+local recent = activeUsers
+    :select('id', 'username')
+    :orderBy('last_seen', 'desc')
+    :limit(10)
+    :get()
+
+local user = activeUsers:where(op.eq('id', 42)):first()
+```
+
+The lookup for user `42` inherits the `active` filter and uses the default selection of all columns.
+
+| Method                           | Behavior                                                                                                                                                                                                                                                                    |
+| -------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| `:select(...)`                   | Select one or more columns or expressions as separate arguments (`:select('id', 'username')`) or as a non-empty dense array (`:select({ 'id', 'username' })`). Use `:select('*')` or omit `:select()` to select all columns. Repeated calls replace the previous selection. |
+| `:where(predicate)`              | Add a `Builder.op` predicate, a `Builder.raw` expression, or a string placeholder predicate such as `'id = ?'`. Repeated calls combine with `AND`.                                                                                                                          |
+| `:groupBy(column, ...)`          | Group by one or more dot-separated column names. Repeated calls append columns.                                                                                                                                                                                             |
+| `:orderBy(column, direction?)`   | Sort by one dot-separated column name. Use `'asc'` (default) or `'desc'`. Call again to break ties.                                                                                                                                                                         |
+| `:limit(n)`                      | Return at most `n` rows. Accepts non-negative safe integers (`0` to `9007199254740991`). Repeated calls replace the previous limit.                                                                                                                                         |
+| `:get(...bindings, callback?)`   | Return an array of rows, or an empty array when nothing matches. Pass positional bindings for string `:where()` predicates before the optional callback.                                                                                                                    |
+| `:first(...bindings, callback?)` | Return one row or `nil`. Accepts the same positional bindings and optional callback as `:get(...)`. Caps the limit at `1` while preserving an explicit `:limit(0)`.                                                                                                         |
+
+### Reusable lookups and positional bindings [#reusable-lookups-and-positional-bindings]
+
+For reusable read queries, pass string comparison predicates with a single `?` to `:where()` and supply the values as separate arguments to `:get(...)` or `:first(...)` in the order those predicates were added:
+
+```lua
+local selectStash = Builder.table('ox_inventory')
+    :select('data')
+    :where('owner = ?')
+    :where('name = ?')
+
+local stash = selectStash:first('cid12345', 'armoury')
+```
+
+* Supported string operators are `=`, `!=`, `<>`, `>`, `>=`, `<`, `<=`, and `LIKE` (case-insensitive).
+* The column must be a bare or dot-separated identifier using only letters, digits, `_`, `.`, and `$`.
+* String predicates can be combined with `Builder.op` or `Builder.raw` predicates on the same read query; positional arguments only fill the `?` string predicates.
+* The number of binding arguments passed to `:get(...)` or `:first(...)` must match the number of string predicates exactly.
+* String `?` predicates are **read-only**: they are rejected by `:update()`, `:delete()`, and inside `op.allOf()` / `op.anyOf()`.
+
+### Predicates [#predicates]
+
+Use `local op = Builder.op` to access the operators below. A column can be a dot-separated identifier string (such as `'users.id'`) or a `Builder.raw` expression. Values must be strings, booleans, or finite numbers.
+
+| Operator                                               | Meaning                                                                                              |
+| ------------------------------------------------------ | ---------------------------------------------------------------------------------------------------- |
+| `op.eq(column, value)`, `op.ne(column, value)`         | SQL `=` and `!=`.                                                                                    |
+| `op.gt(column, value)`, `op.gte(column, value)`        | SQL `>` and `>=`.                                                                                    |
+| `op.lt(column, value)`, `op.lte(column, value)`        | SQL `<` and `<=`.                                                                                    |
+| `op.like(column, pattern)`                             | Match a SQL `LIKE` pattern string, such as `'Alex%'`.                                                |
+| `op.inArray(column, values)`                           | Match any value in a dense array. An empty array matches no rows (`1 = 0`).                          |
+| `op.isNull(column)`, `op.isNotNull(column)`            | Test for SQL `NULL` or a non-null value.                                                             |
+| `op.allOf(predicate, ...)`, `op.anyOf(predicate, ...)` | Group one or more predicates with `AND` or `OR`, respectively. Groups can be nested up to 64 levels. |
+
+### Expressions and aggregates [#expressions-and-aggregates]
+
+Use `Builder.as(expression, alias)` to name a result column. It accepts a column name, a `Builder.raw` expression, or a `Builder.fn` helper. Table and column names may be dot-qualified, while `alias` must be a single unqualified identifier.
+
+`Builder.fn.count()` counts rows (`COUNT(*)`). `Builder.fn.count(column)` counts non-null values in a column. `Builder.fn.sum(column)` and `Builder.fn.max(column)` return the sum and maximum. Each takes a column identifier string and can be selected directly or aliased with `Builder.as`.
+
+```lua
+local fn, op = Builder.fn, Builder.op
+
+local roster = Builder.table('users')
+    :select('job', Builder.as(fn.count(), 'on_duty'))
+    :where(op.eq('active', true))
+    :where(op.anyOf(op.eq('job', 'police'), op.eq('job', 'ambulance')))
+    :groupBy('job')
+    :orderBy('on_duty', 'desc')
+    :get()
+```
+
+Wrap `Builder.fn.unixTimestamp(column)` in `Builder.as` when selecting a Unix timestamp; it cannot be selected unaliased or used in `:where()`.
+
+To include a SQL fragment in `:select()`, directly in `:where()` (or `op.allOf` / `op.anyOf`), or on the column side of a `Builder.op` predicate, use `Builder.raw(sql, bindings?)`:
+
+```lua
+local user = Builder.table('users')
+    :select('id', Builder.as(Builder.fn.unixTimestamp('last_seen'), 'last_seen_unix'))
+    :where(Builder.raw('LOWER(??) = LOWER(?)', { 'username', 'Alex' }))
+    :first()
+```
+
+Keep the SQL fragment static in your code and choose any runtime table or column names from an allowlist. Supply one binding per placeholder, in order: `?` binds a scalar value (string, boolean, or finite number) and `??` quotes a dot-separated identifier. Literal `?` characters are rejected anywhere in the raw SQL string—including inside quoted strings, backticks, or comments—so always pass text containing `?` as a bound value via `?`.
+
+## Write rows [#write-rows]
+
+A row is a non-empty plain Lua table keyed by **unqualified** column names (no dots). Values can be strings, booleans, finite numbers, or `Builder.NULL` to write SQL `NULL`. Assigning `nil` omits the key in Lua. Array arguments, including batches of rows, must be dense arrays (consecutive integer keys starting at `1`).
+
+| Method                                   | Behavior                                                                                                                                                                                                                             | Result                                                                                   |
+| ---------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | ---------------------------------------------------------------------------------------- |
+| `:insert(rowOrRows, callback?)`          | Insert one non-empty row or a non-empty dense array of rows with identical column names.                                                                                                                                             | MySQL's `insertId`. For a batch with auto-increment IDs, this is the first generated ID. |
+| `:upsert(row, updateColumns, callback?)` | Insert a single row. On a primary or unique key conflict (`ON DUPLICATE KEY UPDATE`), update the listed columns using values from that row. `updateColumns` must be a non-empty dense array of unique column names present in `row`. | MySQL's `insertId`, which can be `0`.                                                    |
+| `:update(values, callback?)`             | Set the given columns on matching rows. Supply at least one column.                                                                                                                                                                  | Affected row count.                                                                      |
+| `:delete(callback?)`                     | Delete matching rows.                                                                                                                                                                                                                | Affected row count.                                                                      |
+
+Start `:insert()` and `:upsert()` directly from `Builder.table(name)`—both reject `:where()` and `:allowAll()`. `:update()` and `:delete()` require `:where()` or an explicit `:allowAll()` for a table-wide operation; if you supply both, the filter still applies. `:select()`, `:groupBy()`, `:orderBy()`, and `:limit()` apply only to reads and are rejected on all mutations. `:allowAll()` is rejected on reads, inserts, and upserts.
+
+```lua
+-- users.id is an auto-increment primary key and users.identifier has a UNIQUE index.
+local users = Builder.table('users')
+local firstId = users:insert({
+    { identifier = 'license:abc', username = 'Alex' },
+    { identifier = 'license:def', username = 'Sam' },
+})
+
+local insertId = users:upsert(
+    { identifier = 'license:abc', username = 'Alexandra' },
+    { 'username' }
+)
+
+local updated = users:where(Builder.op.eq('id', firstId)):update({ last_seen = Builder.NULL })
+local deleted = Builder.table('sessions'):where(Builder.op.eq('revoked', true)):delete()
+```
+
+## Callbacks, errors, and debugging [#callbacks-errors-and-debugging]
+
+All six execution methods (`:get`, `:first`, `:insert`, `:upsert`, `:update`, `:delete`) execute via MySQL server-side prepared statements while preserving oxmysql's query type casting, and accept an optional final callback.
+
+Without a callback, call the method directly in a server context that can yield—it awaits the result internally. Do not append `.await`. Use `pcall` to catch errors from an awaited query.
+
+In callback mode, oxmysql logs execution errors by default. Add `mysql_option 'return_callback_errors'` to the consuming resource's `fxmanifest.lua` to receive execution errors as the second callback argument. Lua-side argument validation raises an error synchronously before the query runs, even when a callback is provided.
+
+```lua
+Builder.table('users'):where(Builder.op.eq('id', 42)):first(function(user, err)
+    if err then
+        print(err)
+    elseif user then
+        print(user.username)
+    end
+end)
+```
+
+To log compiled SQL and execution times for builder queries to the server console, add `set mysql_builder_debug true` to `server.cfg`.
+
+## Limits and unsupported features [#limits-and-unsupported-features]
+
+### Unsupported operations [#unsupported-operations]
+
+Use parameterized `MySQL` functions (such as `MySQL.query.await`, `MySQL.update.await`, or `MySQL.transaction.await`) when you need any of the following:
+
+* **JavaScript / TypeScript or non-MySQL dialects**: the builder is a Lua server-only API targeting MySQL/MariaDB.
+* **Multi-table queries**: no `JOIN`, subqueries, CTEs (`WITH`), or `UNION`.
+* **Additional read clauses and terminals**: no `OFFSET`, `DISTINCT`, `HAVING`, `RETURNING`, or `scalar` terminal.
+* **Transactions**: builder queries cannot be executed inside `MySQL.startTransaction` or `MySQL.transaction`.
+* **Advanced writes**: no batch `:upsert()` (single row only), no `ORDER BY` or `LIMIT` on `:update()` / `:delete()`, and no SQL expressions (`Builder.raw`) in write values (for example, `balance = balance + 100` or `NOW()`).
+* **Additional operators and functions**: `Builder.op` does not include `NOT`, `NOT IN`, `NOT LIKE`, `BETWEEN`, or column-to-column comparisons; `Builder.fn` only provides `count`, `sum`, `max`, and `unixTimestamp`. Use `Builder.raw(...)` in `:select()` or `:where()` for other SQL functions or expressions.
+* **Raw `groupBy` / `orderBy` expressions**: `:groupBy()` and `:orderBy()` only accept column identifier strings, not `Builder.raw`.
+
+### Validation limits and constraints [#validation-limits-and-constraints]
+
+* **Value types**: scalar values must be strings, booleans, or finite numbers—`nil`, `NaN`, `math.huge`, `-math.huge`, functions, and tables are rejected. Serialize JSON values to strings before passing them.
+* **`Builder.NULL` scope**: only valid as a column value in `:insert()`, `:upsert()`, and `:update()`. It is rejected in predicates, `:get()` / `:first()` positional bindings, and `Builder.raw()` bindings (use `op.isNull` / `op.isNotNull` for `NULL` checks).
+* **Identifiers**: every segment must be non-empty (not whitespace-only) and cannot contain `.`, `*`, `?`, or ASCII control characters (`0x00`–`0x1F`, `0x7F`). Dot-separated names cannot start or end with `.` or contain `..`. Aliases (`Builder.as`) and write column keys must be single unqualified names.
+* **Wildcard selection**: `'*'` must be the only argument to `:select()`; mixing `'*'` with other columns or using qualified wildcards like `'users.*'` is rejected.
+* **Predicate nesting**: `op.allOf` and `op.anyOf` groups can be nested at most **64 levels** deep.
+* **Limit bounds**: `:limit(n)` accepts integers from `0` to `9007199254740991` (the maximum safe integer).
+* **Dense arrays**: array inputs (`:select({...})`, `op.inArray`, batch `:insert`, `:upsert` update columns, `Builder.raw` bindings) must be plain tables with consecutive integer keys starting at `1` and no metatables.
+* **Batch insert columns**: every row in a multi-row `:insert()` must have the exact same set of column keys. Use `Builder.NULL` instead of omitting optional columns.
+* **Immutable builders**: builder instances cannot be modified in place; assigning fields or accessing unsupported methods raises an error.
+
+
 # Using the Debug UI (/docs/oxmysql/ui)
 
 
@@ -3616,149 +3959,675 @@ Columns can be sorted by ascending and descending order, and hovering over a que
 ![oxmysql\_ui\_queries](https://i.imgur.com/gZpJoIg.png)
 
 
-# Fivemanage (/docs/resources/fivemanage)
+# Common (/docs/ox_core/Functions/common)
 
 
 
-<div
-  style="{
-  display: &#x22;grid&#x22;,
-  placeItems: &#x22;center&#x22;,
-}"
->
-  <a
-    href="https://refer.fivemanage.com/overextended"
-    style="{
-    background: &#x22;no-repeat url('/static/fivemanage.png')&#x22;,
-    backgroundSize: &#x22;contain&#x22;,
-    fontSize: &#x22;3rem&#x22;,
-    fontWeight: &#x22;500&#x22;,
-    verticalAlign: &#x22;middle&#x22;,
-    paddingLeft: &#x22;2em&#x22;,
-  }"
-  >
-    {" "}
+## Ox.GetGroupPermissions [#oxgetgrouppermissions]
 
-    Fivemanage
-  </a>
-</div>
+Returns the `OxGroupPermissions` object for the group
 
-Fivemanage is an all-in-one SaaS platform for communities looking to improve their workflow, offering a range of features to faciliate easier management
-and administration of your FiveM server. They offer fast and reliable content delivery - with full support for image, video, and audio files - and seamless
-logging to track player and server activity while ensuring dependable performance and security.
+```lua
+Ox.GetGroupPermissions(groupName)
+```
 
-Fivemanage integrates seamlessly into your FiveM server with native support via ox\_lib and oxmysql, or through their official FiveM SDK.
+**Parameters**
 
-They offer a generous free plan with enough storage to get you started, and a variety of paid plans designed for both small and large servers needing access to more storage and advanced feeatures.
+* groupName: `string`
 
-Get started with [Fivemanage](https://refer.fivemanage.com/overextended) today.
+**Returns**
 
+* `OxGroupPermissions`
 
-# Resources (/docs/resources)
+## Ox.GetTopVehicleStats [#oxgettopvehiclestats]
 
+Returns an object containing the top vehicle stats, either overall or for a specific category (land, air, sea).
 
+```lua
+Ox.GetTopVehicleStats(category?)
+```
 
+**Parameters**
 
+* category?: `string`
 
-<Cards>
-  {getPageTreePeers(source.getPageTree(), "/docs/resources").map((peer) => (
-      <Card key={peer.url} title={peer.name} href={peer.url}>
-        {peer.description}
-      </Card>
-    ))}
-</Cards>
+**Returns**
 
+* `VehicleStats` | `{ [string]: VehicleStats }`
 
-# Prism Host (/docs/resources/prism-host)
+### VehicleStats [#vehiclestats]
 
+* `object`
+  * acceleration: `number`
+  * braking: `number`
+  * handling: `number`
+  * speed: `number`
+  * traction: `number`
 
+## Ox.GetVehicleData [#oxgetvehicledata]
 
-<div
-  style="{
-  display: &#x22;grid&#x22;,
-  placeItems: &#x22;center&#x22;,
-}"
->
-  <a
-    href="https://prism-host.com/overextended"
-    style="{
-    background: &#x22;no-repeat url('/static/prism.png') center&#x22;,
-    backgroundSize: &#x22;contain&#x22;,
-    fontWeight: &#x22;500&#x22;,
-    height: &#x22;4em&#x22;,
-    width: &#x22;100%&#x22;,
-  }"
-  />
-</div>
+Returns VehicleData for all vehicles, or optionally a specific model or array of models.
 
-Prism Host delivers performance-focused hosting without the inflated price tag. From game servers and VPS to dedicated hardware and web hosting, we build around fast hardware, practical pricing, and responsive support.
+```lua
+Ox.GetVehicleData(filter?)
+```
 
-Get started with [Prism Host](https://prism-host.com/overextended) today using the code `OVEREXTENDED` at checkout.
+**Parameters**
 
+* filter?: `string` | `string[]`
 
-# Tebex Creators (/docs/resources/tebex-creators)
+**Returns**
 
+* `{ [string]: VehicleData }` | `VehicleData`
 
+### VehicleData [#vehicledata]
 
+* `object`
+  * class: `VehicleClasses`
+  * doors: `number`
+  * make: `string`
+  * name: `string`
+  * price: `number`
+  * seats: `number`
+  * type: `string`
+  * weapons?: `true`
 
+## Ox.GetVehicleNetworkType [#oxgetvehiclenetworktype]
 
-Creator codes allow Tebex stores to share revenue with other creators, giving a discount to the customer at the same time.
-We make these deals to advertise trusted creators who meet our criteria.
+Returns the netobj type of a vehicle model, which may differ from the vehicle type (e.g. blimp is networked as heli).
 
-* The creator is reputable and provides quality customer service.
-* The creator understands and respects [open source](https://opensource.org/) licenses.
-* Resources follow best practices and are highly configurable or source-available.
+```lua
+Ox.GetVehicleNetworkType(modelName)
+```
 
-You can apply a creator code at checkout under "Support A Creator".
+**Parameters**
 
-{CreatorCodes([
-  ["Andyyy", "https://andyyy.tebex.io/", "ox20", 20 , "/static/creators/andy.png"],
-  ["Berkie's Workshop", "https://berkie.tebex.io/", "ox10", 10 , "/static/creators/berkie.png"],
-  ["Dolu Mods", "https://dolu.tebex.io/", "overextended", 25 , "/static/creators/dolu.png"],
-  ["Electus Scripts", "https://store.electus-scripts.com/", "ox10", 10 , "/static/creators/electus.png"],
-  ["Loaf Scripts", "https://store.loaf-scripts.com/", "ox10", 10 , "/static/creators/loaf.png"],
-  ["OT Studios", "https://store.otstudios.net/ox", "ox10", 10 , "/static/creators/otstudios.png"],
-  ["Randolio Scripts", "https://randolio.tebex.io/", "OVEREXTENDED", 20 , "/static/creators/randolio.png"],
-  ["rcore", "https://store.rcore.cz/", "ox10", 10 , "/static/creators/rcore.png"],
-  ["Artwork Inventory", "https://artwork-inventory.tebex.io/", "ox10", 10 , "/static/creators/artworkInventory.gif"],
-  ["Renewed Scripts", "https://renewed.tebex.io/ox", "ox15", 15 , "/static/creators/renewed.png"],
-  ["Scuffed Labs", "https://scuffedlabs.com/", "overextended", 10, "/static/creators/scuffedlabs.png"],
-  ["RAHE Development", "https://rahe.tebex.io/", "ox10", 10, "/static/creators/rahe.png"],
-  ["Qwaly Scripts", "https://qwaly.dev/", "ox10", 10, "/static/creators/qwaly.png"],
-  ["Ehbw Scripts", "https://ehbw.tebex.io/", "ox10", 10, "/static/creators/ehbw.png"],
-  ["Lation Scripts", "https://lationscripts.com/", "ox10", 10, "/static/creators/lation.png"],
-  ["Fuksus", "https://resources.fuksus.com/", "OX15", 15, "/static/creators/fuksus.png"],
-  ["TeamsGG", "https://teamsgg.dev/", "ox10", 10, "/static/creators/teamsgg.png"],
-  ["MadCap Scripts", "https://madcap-scripts.tebex.io/", "ox10", 10, "/static/creators/madcap.png"],
-  ["Stevo Scripts", "https://store.stevoscripts.com/", "overextended", 10, "/static/creators/steve.png"],
-  ["Inferno Collection", "https://store.inferno-collection.com/", "ox7", 7, "/static/creators/inferno.png"]
-  ])}
+* modelName: `string`
+
+**Returns**
+
+* `string`
 
 
-# Templates (/docs/resources/templates)
+# Server (/docs/ox_core/Functions/server)
 
 
 
-We currently publish two templates for FiveM developers.
+## Ox.CreateAccount [#oxcreateaccount]
 
-## fxserver [#fxserver]
+Creates a new account for a character with the given charId or stateId.
 
-This template is intended for developers looking to quickly install fxserver and create a monorepo for simple resource management.
+```lua
+Ox.CreateAccount(ownerId, label)
+```
 
-If you prefer to run fxserver in a container, look elsewhere.
+**Parameters**
 
-**[Browse repository](https://github.com/overextended/fxserver)**
+* ownerId: `number` | `string`
+* label: `string`
 
-## fivem-ts [#fivem-ts]
+**Returns**
 
-If you're looking to start creating resources with TypeScript but don't know what tools to use, settings to configure, or just hate having to setup new projects then we've got you covered.
+* [`OxAccount`](/ox_core/Classes/Server/OxAccount)
 
-* Setup for working with our libraries (@overextended/core and @overextended/ox\_lib).
-* Uses [tsdown](https://tsdown.dev/) for fast build times and compatibility with a large [plugin](https://tsdown.dev/advanced/plugins) ecosystem.
-* Optionally scaffold a new webapp with [vite](https://vite.dev/guide/).
-* Fully configured for FiveM and FXServer.
+## Ox.CreateGroup [#oxcreategroup]
 
-**[Browse repository](https://github.com/overextended/fivem-ts)**
+Creates a new group from the given data, handling all database interactions internally.
+
+```lua
+Ox.CreateGroup(data)
+```
+
+**Parameters**
+
+* data: `object`
+  * name: `string`
+  * label: `string`
+  * grades: `object[]`
+    * label: `string`
+    * accountRole?: `string`
+  * type?: `string`
+  * colour?: `number`
+  * hasAccount?: `boolean`
+
+## Ox.CreateVehicle [#oxcreatevehicle]
+
+Creates a new vehicle, which will be saved to the database if it has an assigned owner or group.
+
+```lua
+Ox.CreateVehicle(data, coords, heading)
+```
+
+**Parameters**
+
+* data: `string` | `object`
+  * model: `string`
+  * owner?: `number`
+  * group?: `string`
+  * stored?: `string`
+  * properties?: `object`
+* coords?: `vector3`
+* heading?: `number`
+
+**Returns**
+
+* [`OxVehicle`](/ox_core/Classes/Server/OxVehicle)
+
+## Ox.DeleteAccountInvoice [#oxdeleteaccountinvoice]
+
+Deletes the account invoice with the given invoiceId.
+
+```lua
+Ox.DeleteAccountInvoice(invoiceId)
+```
+
+**Parameters**
+
+* invoiceId: `number`
+
+**Returns**
+
+* `object`
+  * success: `boolean`
+  * message?: `string`
+
+## Ox.DeleteGroup [#oxdeletegroup]
+
+Deletes all data associated with the given group name, such as group grades, vehicles, etc.
+
+```lua
+Ox.DeleteGroup(groupName)
+```
+
+**Parameters**
+
+* groupName: `string`
+
+## Ox.GenerateVehiclePlate [#oxgeneratevehicleplate]
+
+Generate a unique vehicle plate that doesn't exist in database. Pattern defaults to `ox:plateFormat` if not provided.
+
+```lua
+Ox.GenerateVehiclePlate(pattern)
+```
+
+**Parameters**
+
+* pattern?: `string`
+
+**Returns**
+
+* `string`
+
+## Ox.GenerateVehicleVin [#oxgeneratevehiclevin]
+
+Generate a unique vehicle identification number that doesn't exist in database.
+
+```lua
+Ox.GenerateVehicleVin(modelName)
+```
+
+**Parameters**
+
+* modelName: `string`
+  * Vehicle information (i.e. model and make) are used as part of the VIN.
+
+**Returns**
+
+* `string`
+
+## Ox.GetAccount [#oxgetaccount]
+
+Get the `OxAccount` with the given accountId.
+
+```lua
+Ox.GetAccount(accountId)
+```
+
+**Parameters**
+
+* accountId: `number`
+
+**Returns**
+
+* [`OxAccount`](/ox_core/Classes/Server/OxAccount)
+
+## Ox.GetCharacterAccount [#oxgetcharacteraccount]
+
+Get the default `OxAccount` for a character by their charId or stateId.
+
+```lua
+Ox.GetCharacterAccount(id)
+```
+
+**Parameters**
+
+* id: `number` | `string`
+
+**Returns**
+
+* [`OxAccount`](/ox_core/Classes/Server/OxAccount)
+
+## Ox.GetCharIdFromStateId [#oxgetcharidfromstateid]
+
+Get a character's charId from their stateId.\
+*Note: This queries the database and shouldn't be used excessively*
+
+```lua
+Ox.GetCharIdFromStateId(stateId)
+```
+
+**Parameters**
+
+* stateId: `string`
+
+**Returns**
+
+* `number`
+
+## Ox.GetGroupAccount [#oxgetgroupaccount]
+
+Get the `OxAccount` for a group.
+
+```lua
+Ox.GetGroupAccount(groupName)
+```
+
+**Parameters**
+
+* groupName: `string`
+
+**Returns**
+
+* [`OxAccount`](/ox_core/Classes/Server/OxAccount)
+
+## Ox.GetGroupsByType [#oxgetgroupsbytype]
+
+Returns an array of group names which have the given group type.
+
+```lua
+Ox.GetGroupsByType(groupType)
+```
+
+**Parameters**
+
+* groupType: `string`
+
+**Returns**
+
+* `string[]`
+
+## Ox.GetGroup [#oxgetgroup]
+
+Get an `OxGroup` from its name.
+
+```lua
+Ox.GetGroup(name)
+```
+
+**Parameters**
+
+* name: `string`
+
+**Returns**
+
+* `OxGroup`
+
+## Ox.GetPlayer [#oxgetplayer]
+
+Get an `OxPlayer` from its player id.
+
+```lua
+Ox.GetPlayer(playerId)
+```
+
+**Parameters**
+
+* playerId: `number`
+
+**Returns**
+
+* [`OxPlayer`](/ox_core/Classes/Server/OxPlayer)
+
+## Ox.GetPlayerFromFilter [#oxgetplayerfromfilter]
+
+Get the first `OxPlayer` matching a filter.
+
+```lua
+Ox.GetPlayerFromFilter(filter)
+```
+
+**Parameters**
+
+* filter?: `{ [string]: any }`
+  * Compare player fields and metadata against the given key-value pairs.
+  * Groups can be given as a string or array of strings to match.
+
+**Returns**
+
+* [`OxPlayer`](/ox_core/Classes/Server/OxPlayer)
+
+## Ox.GetPlayerFromUserId [#oxgetplayerfromuserid]
+
+Get an `OxPlayer` from its user id.
+
+```lua
+Ox.GetPlayerFromUserId(userId)
+```
+
+**Parameters**
+
+* userId: `number`
+
+**Returns**
+
+* [`OxPlayer`](/ox_core/Classes/Server/OxPlayer)
+
+## Ox.GetPlayerFromCharId [#oxgetplayerfromcharid]
+
+Get an `OxPlayer` from its character id.
+
+```lua
+Ox.GetPlayerFromCharId(charId)
+```
+
+**Parameters**
+
+* charId: `number`
+
+**Returns**
+
+* [`OxPlayer`](/ox_core/Classes/Server/OxPlayer)
+
+## Ox.GetPlayers [#oxgetplayers]
+
+Get an array of containing `OxPlayer` for all players matching a filter, if given.
+
+```lua
+Ox.GetPlayers(filter)
+```
+
+**Parameters**
+
+* filter?: `{ [string]: any }`
+  * Compare player fields and metadata against the given key-value pairs.
+  * Groups can be given as a string or array of strings to match.
+
+**Returns**
+
+* [`OxPlayer[]`](/ox_core/Classes/Server/OxPlayer)
+
+## Ox.GetVehicle [#oxgetvehicle]
+
+Get an `OxVehicle` from its entity id.
+
+```lua
+Ox.GetVehicle(entityId)
+```
+
+**Parameters**
+
+* entityId: `number`
+
+**Returns**
+
+* [`OxVehicle`](/ox_core/Classes/Server/OxVehicle)
+
+## Ox.GetVehicleFromFilter [#oxgetvehiclefromfilter]
+
+Get the first `OxVehicle` matching a filter.
+
+```lua
+Ox.GetVehicleFromFilter(filter)
+```
+
+**Parameters**
+
+* filter?: `{ [string]: any }`
+  * Compare vehicle fields and metadata against the given key-value pairs.
+
+**Returns**
+
+* [`OxVehicle`](/ox_core/Classes/Server/OxVehicle)
+
+## Ox.GetVehicleFromNetId [#oxgetvehiclefromnetid]
+
+Get an `OxVehicle` from its network id.
+
+```lua
+Ox.GetVehicleFromNetId(netId)
+```
+
+**Parameters**
+
+* netId: `number`
+
+**Returns**
+
+* [`OxVehicle`](/ox_core/Classes/Server/OxVehicle)
+
+## Ox.GetVehicleFromVin [#oxgetvehiclefromvin]
+
+Get an `OxVehicle` from its VIN.
+
+```lua
+Ox.GetVehicleFromVin(vin)
+```
+
+**Parameters**
+
+* vin: `string`
+
+**Returns**
+
+* [`OxVehicle`](/ox_core/Classes/Server/OxVehicle)
+
+## Ox.GetVehicles [#oxgetvehicles]
+
+Get an array of containing `OxVehicle` for all vehicles matching a filter, if given.
+
+```lua
+Ox.GetVehicles(filter)
+```
+
+**Parameters**
+
+* filter?: `{ [string]: any }`
+  * Compare vehicle fields and metadata against the given key-value pairs.
+
+**Returns**
+
+* [`OxVehicle[]`](/ox_core/Classes/Server/OxVehicle)
+
+## Ox.RemoveGroupPermission [#oxremovegrouppermission]
+
+Removes a permission from a specified group and minimum grade.
+
+```lua
+Ox.RemoveGroupPermission(groupName, grade, permission)
+```
+
+**Parameters**
+
+* groupName: `string`
+* grade: `number`
+* permission: `string`
+
+## Ox.SaveAllPlayers [#oxsaveallplayers]
+
+Save all players to the database.
+
+```lua
+Ox.SaveAllPlayers()
+```
+
+## Ox.SaveAllVehicles [#oxsaveallvehicles]
+
+Save all vehicles to the database.
+
+```lua
+Ox.SaveAllVehicles()
+```
+
+## Ox.SetGroupPermission [#oxsetgrouppermission]
+
+Assigns a permission to a specified group and minimum grade, which will be inherited by higher grades.
+
+```lua
+Ox.SetGroupPermission(groupName, grade, permission, value)
+```
+
+**Parameters**
+
+* groupName: `string`
+* grade: `number`
+* permission: `string`
+* value: `allow` | `deny`
+
+**Example**
+
+```lua
+-- Adding a permission to a group (server side)
+Ox.SetGroupPermission('police', 1, 'handcuff', 'allow')
+
+-- Checking if a player has the 'handcuff' permission
+if player.hasPermission('group.police.handcuff') then
+    -- Do something
+end
+```
+
+## Ox.SpawnVehicle [#oxspawnvehicle]
+
+Spawns an `OxVehicle` with the given dbId, if it hasn't already been spawned.
+
+```lua
+Ox.SpawnVehicle(dbId, coords, heading)
+```
+
+**Parameters**
+
+* dbId: `number`
+* coords: `vector3`
+* heading?: `number`
+
+**Returns**
+
+* [`OxVehicle`](/ox_core/Classes/Server/OxVehicle)
+
+## Ox.GetLicense [#oxgetlicense]
+
+Get license data from its name.
+
+```lua
+Ox.GetLicense(name)
+```
+
+**Parameters**
+
+* name: `string`
+
+**Returns**
+
+* `OxLicense`
+
+## Ox.GetLicenses [#oxgetlicenses]
+
+Get all licenses' data.
+
+```lua
+Ox.GetLicenses()
+```
+
+**Returns**
+
+* `OxLicense[]`
+
+## Ox.GetGroupActivePlayers [#oxgetgroupactiveplayers]
+
+Returns an array of all active players in the specified group.
+
+```lua
+Ox.GetGroupActivePlayers(groupName)
+```
+
+**Parameters**
+
+* groupName: `string`
+
+**Returns**
+
+* `number[]`
+
+## Ox.GetGroupActivePlayersByType [#oxgetgroupactiveplayersbytype]
+
+Returns an array of all active players aggregated from groups matching the specified type.
+
+```lua
+Ox.GetGroupActivePlayers(groupType)
+```
+
+**Parameters**
+
+* groupType: `string`
+
+**Returns**
+
+* `number[]`
+
+## Ox.BanUser [#oxbanuser]
+
+Bans a user from the server.
+
+```lua
+Ox.BanUser(userId, reason, hours)
+```
+
+**Parameters**
+
+* userId: `number`
+* reason?: `string`
+* hours?: `number`
+
+**Returns**
+
+* `boolean`
+
+## Ox.IsUserBanned [#oxisuserbanned]
+
+Checks if a user is currently banned and returns ban details if they are.
+
+```lua
+Ox.IsUserBanned(userId)
+```
+
+**Parameters**
+
+* userId: `number`
+
+**Returns**
+
+* `BanDetails` | `nil`
+  * reason: `string`
+  * banned\_at: `string`
+  * unban\_at: `string`
+  * userId: `number`
+  * token: `string`
+
+## Ox.UnbanUser [#oxunbanuser]
+
+Removes a ban from a user.
+
+```lua
+Ox.UnbanUser(userId)
+```
+
+**Parameters**
+
+* userId: `number`
+
+**Returns**
+
+* `boolean`
 
 
 # Client Events (/docs/ox_core/Events/client)
@@ -4536,677 +5405,6 @@ When an invoice is paid.
       * toAccount: `number`
   </Tab>
 </Tabs>
-
-
-# Common (/docs/ox_core/Functions/common)
-
-
-
-## Ox.GetGroupPermissions [#oxgetgrouppermissions]
-
-Returns the `OxGroupPermissions` object for the group
-
-```lua
-Ox.GetGroupPermissions(groupName)
-```
-
-**Parameters**
-
-* groupName: `string`
-
-**Returns**
-
-* `OxGroupPermissions`
-
-## Ox.GetTopVehicleStats [#oxgettopvehiclestats]
-
-Returns an object containing the top vehicle stats, either overall or for a specific category (land, air, sea).
-
-```lua
-Ox.GetTopVehicleStats(category?)
-```
-
-**Parameters**
-
-* category?: `string`
-
-**Returns**
-
-* `VehicleStats` | `{ [string]: VehicleStats }`
-
-### VehicleStats [#vehiclestats]
-
-* `object`
-  * acceleration: `number`
-  * braking: `number`
-  * handling: `number`
-  * speed: `number`
-  * traction: `number`
-
-## Ox.GetVehicleData [#oxgetvehicledata]
-
-Returns VehicleData for all vehicles, or optionally a specific model or array of models.
-
-```lua
-Ox.GetVehicleData(filter?)
-```
-
-**Parameters**
-
-* filter?: `string` | `string[]`
-
-**Returns**
-
-* `{ [string]: VehicleData }` | `VehicleData`
-
-### VehicleData [#vehicledata]
-
-* `object`
-  * class: `VehicleClasses`
-  * doors: `number`
-  * make: `string`
-  * name: `string`
-  * price: `number`
-  * seats: `number`
-  * type: `string`
-  * weapons?: `true`
-
-## Ox.GetVehicleNetworkType [#oxgetvehiclenetworktype]
-
-Returns the netobj type of a vehicle model, which may differ from the vehicle type (e.g. blimp is networked as heli).
-
-```lua
-Ox.GetVehicleNetworkType(modelName)
-```
-
-**Parameters**
-
-* modelName: `string`
-
-**Returns**
-
-* `string`
-
-
-# Server (/docs/ox_core/Functions/server)
-
-
-
-## Ox.CreateAccount [#oxcreateaccount]
-
-Creates a new account for a character with the given charId or stateId.
-
-```lua
-Ox.CreateAccount(ownerId, label)
-```
-
-**Parameters**
-
-* ownerId: `number` | `string`
-* label: `string`
-
-**Returns**
-
-* [`OxAccount`](/ox_core/Classes/Server/OxAccount)
-
-## Ox.CreateGroup [#oxcreategroup]
-
-Creates a new group from the given data, handling all database interactions internally.
-
-```lua
-Ox.CreateGroup(data)
-```
-
-**Parameters**
-
-* data: `object`
-  * name: `string`
-  * label: `string`
-  * grades: `object[]`
-    * label: `string`
-    * accountRole?: `string`
-  * type?: `string`
-  * colour?: `number`
-  * hasAccount?: `boolean`
-
-## Ox.CreateVehicle [#oxcreatevehicle]
-
-Creates a new vehicle, which will be saved to the database if it has an assigned owner or group.
-
-```lua
-Ox.CreateVehicle(data, coords, heading)
-```
-
-**Parameters**
-
-* data: `string` | `object`
-  * model: `string`
-  * owner?: `number`
-  * group?: `string`
-  * stored?: `string`
-  * properties?: `object`
-* coords?: `vector3`
-* heading?: `number`
-
-**Returns**
-
-* [`OxVehicle`](/ox_core/Classes/Server/OxVehicle)
-
-## Ox.DeleteAccountInvoice [#oxdeleteaccountinvoice]
-
-Deletes the account invoice with the given invoiceId.
-
-```lua
-Ox.DeleteAccountInvoice(invoiceId)
-```
-
-**Parameters**
-
-* invoiceId: `number`
-
-**Returns**
-
-* `object`
-  * success: `boolean`
-  * message?: `string`
-
-## Ox.DeleteGroup [#oxdeletegroup]
-
-Deletes all data associated with the given group name, such as group grades, vehicles, etc.
-
-```lua
-Ox.DeleteGroup(groupName)
-```
-
-**Parameters**
-
-* groupName: `string`
-
-## Ox.GenerateVehiclePlate [#oxgeneratevehicleplate]
-
-Generate a unique vehicle plate that doesn't exist in database. Pattern defaults to `ox:plateFormat` if not provided.
-
-```lua
-Ox.GenerateVehiclePlate(pattern)
-```
-
-**Parameters**
-
-* pattern?: `string`
-
-**Returns**
-
-* `string`
-
-## Ox.GenerateVehicleVin [#oxgeneratevehiclevin]
-
-Generate a unique vehicle identification number that doesn't exist in database.
-
-```lua
-Ox.GenerateVehicleVin(modelName)
-```
-
-**Parameters**
-
-* modelName: `string`
-  * Vehicle information (i.e. model and make) are used as part of the VIN.
-
-**Returns**
-
-* `string`
-
-## Ox.GetAccount [#oxgetaccount]
-
-Get the `OxAccount` with the given accountId.
-
-```lua
-Ox.GetAccount(accountId)
-```
-
-**Parameters**
-
-* accountId: `number`
-
-**Returns**
-
-* [`OxAccount`](/ox_core/Classes/Server/OxAccount)
-
-## Ox.GetCharacterAccount [#oxgetcharacteraccount]
-
-Get the default `OxAccount` for a character by their charId or stateId.
-
-```lua
-Ox.GetCharacterAccount(id)
-```
-
-**Parameters**
-
-* id: `number` | `string`
-
-**Returns**
-
-* [`OxAccount`](/ox_core/Classes/Server/OxAccount)
-
-## Ox.GetCharIdFromStateId [#oxgetcharidfromstateid]
-
-Get a character's charId from their stateId.\
-*Note: This queries the database and shouldn't be used excessively*
-
-```lua
-Ox.GetCharIdFromStateId(stateId)
-```
-
-**Parameters**
-
-* stateId: `string`
-
-**Returns**
-
-* `number`
-
-## Ox.GetGroupAccount [#oxgetgroupaccount]
-
-Get the `OxAccount` for a group.
-
-```lua
-Ox.GetGroupAccount(groupName)
-```
-
-**Parameters**
-
-* groupName: `string`
-
-**Returns**
-
-* [`OxAccount`](/ox_core/Classes/Server/OxAccount)
-
-## Ox.GetGroupsByType [#oxgetgroupsbytype]
-
-Returns an array of group names which have the given group type.
-
-```lua
-Ox.GetGroupsByType(groupType)
-```
-
-**Parameters**
-
-* groupType: `string`
-
-**Returns**
-
-* `string[]`
-
-## Ox.GetGroup [#oxgetgroup]
-
-Get an `OxGroup` from its name.
-
-```lua
-Ox.GetGroup(name)
-```
-
-**Parameters**
-
-* name: `string`
-
-**Returns**
-
-* `OxGroup`
-
-## Ox.GetPlayer [#oxgetplayer]
-
-Get an `OxPlayer` from its player id.
-
-```lua
-Ox.GetPlayer(playerId)
-```
-
-**Parameters**
-
-* playerId: `number`
-
-**Returns**
-
-* [`OxPlayer`](/ox_core/Classes/Server/OxPlayer)
-
-## Ox.GetPlayerFromFilter [#oxgetplayerfromfilter]
-
-Get the first `OxPlayer` matching a filter.
-
-```lua
-Ox.GetPlayerFromFilter(filter)
-```
-
-**Parameters**
-
-* filter?: `{ [string]: any }`
-  * Compare player fields and metadata against the given key-value pairs.
-  * Groups can be given as a string or array of strings to match.
-
-**Returns**
-
-* [`OxPlayer`](/ox_core/Classes/Server/OxPlayer)
-
-## Ox.GetPlayerFromUserId [#oxgetplayerfromuserid]
-
-Get an `OxPlayer` from its user id.
-
-```lua
-Ox.GetPlayerFromUserId(userId)
-```
-
-**Parameters**
-
-* userId: `number`
-
-**Returns**
-
-* [`OxPlayer`](/ox_core/Classes/Server/OxPlayer)
-
-## Ox.GetPlayerFromCharId [#oxgetplayerfromcharid]
-
-Get an `OxPlayer` from its character id.
-
-```lua
-Ox.GetPlayerFromCharId(charId)
-```
-
-**Parameters**
-
-* charId: `number`
-
-**Returns**
-
-* [`OxPlayer`](/ox_core/Classes/Server/OxPlayer)
-
-## Ox.GetPlayers [#oxgetplayers]
-
-Get an array of containing `OxPlayer` for all players matching a filter, if given.
-
-```lua
-Ox.GetPlayers(filter)
-```
-
-**Parameters**
-
-* filter?: `{ [string]: any }`
-  * Compare player fields and metadata against the given key-value pairs.
-  * Groups can be given as a string or array of strings to match.
-
-**Returns**
-
-* [`OxPlayer[]`](/ox_core/Classes/Server/OxPlayer)
-
-## Ox.GetVehicle [#oxgetvehicle]
-
-Get an `OxVehicle` from its entity id.
-
-```lua
-Ox.GetVehicle(entityId)
-```
-
-**Parameters**
-
-* entityId: `number`
-
-**Returns**
-
-* [`OxVehicle`](/ox_core/Classes/Server/OxVehicle)
-
-## Ox.GetVehicleFromFilter [#oxgetvehiclefromfilter]
-
-Get the first `OxVehicle` matching a filter.
-
-```lua
-Ox.GetVehicleFromFilter(filter)
-```
-
-**Parameters**
-
-* filter?: `{ [string]: any }`
-  * Compare vehicle fields and metadata against the given key-value pairs.
-
-**Returns**
-
-* [`OxVehicle`](/ox_core/Classes/Server/OxVehicle)
-
-## Ox.GetVehicleFromNetId [#oxgetvehiclefromnetid]
-
-Get an `OxVehicle` from its network id.
-
-```lua
-Ox.GetVehicleFromNetId(netId)
-```
-
-**Parameters**
-
-* netId: `number`
-
-**Returns**
-
-* [`OxVehicle`](/ox_core/Classes/Server/OxVehicle)
-
-## Ox.GetVehicleFromVin [#oxgetvehiclefromvin]
-
-Get an `OxVehicle` from its VIN.
-
-```lua
-Ox.GetVehicleFromVin(vin)
-```
-
-**Parameters**
-
-* vin: `string`
-
-**Returns**
-
-* [`OxVehicle`](/ox_core/Classes/Server/OxVehicle)
-
-## Ox.GetVehicles [#oxgetvehicles]
-
-Get an array of containing `OxVehicle` for all vehicles matching a filter, if given.
-
-```lua
-Ox.GetVehicles(filter)
-```
-
-**Parameters**
-
-* filter?: `{ [string]: any }`
-  * Compare vehicle fields and metadata against the given key-value pairs.
-
-**Returns**
-
-* [`OxVehicle[]`](/ox_core/Classes/Server/OxVehicle)
-
-## Ox.RemoveGroupPermission [#oxremovegrouppermission]
-
-Removes a permission from a specified group and minimum grade.
-
-```lua
-Ox.RemoveGroupPermission(groupName, grade, permission)
-```
-
-**Parameters**
-
-* groupName: `string`
-* grade: `number`
-* permission: `string`
-
-## Ox.SaveAllPlayers [#oxsaveallplayers]
-
-Save all players to the database.
-
-```lua
-Ox.SaveAllPlayers()
-```
-
-## Ox.SaveAllVehicles [#oxsaveallvehicles]
-
-Save all vehicles to the database.
-
-```lua
-Ox.SaveAllVehicles()
-```
-
-## Ox.SetGroupPermission [#oxsetgrouppermission]
-
-Assigns a permission to a specified group and minimum grade, which will be inherited by higher grades.
-
-```lua
-Ox.SetGroupPermission(groupName, grade, permission, value)
-```
-
-**Parameters**
-
-* groupName: `string`
-* grade: `number`
-* permission: `string`
-* value: `allow` | `deny`
-
-**Example**
-
-```lua
--- Adding a permission to a group (server side)
-Ox.SetGroupPermission('police', 1, 'handcuff', 'allow')
-
--- Checking if a player has the 'handcuff' permission
-if player.hasPermission('group.police.handcuff') then
-    -- Do something
-end
-```
-
-## Ox.SpawnVehicle [#oxspawnvehicle]
-
-Spawns an `OxVehicle` with the given dbId, if it hasn't already been spawned.
-
-```lua
-Ox.SpawnVehicle(dbId, coords, heading)
-```
-
-**Parameters**
-
-* dbId: `number`
-* coords: `vector3`
-* heading?: `number`
-
-**Returns**
-
-* [`OxVehicle`](/ox_core/Classes/Server/OxVehicle)
-
-## Ox.GetLicense [#oxgetlicense]
-
-Get license data from its name.
-
-```lua
-Ox.GetLicense(name)
-```
-
-**Parameters**
-
-* name: `string`
-
-**Returns**
-
-* `OxLicense`
-
-## Ox.GetLicenses [#oxgetlicenses]
-
-Get all licenses' data.
-
-```lua
-Ox.GetLicenses()
-```
-
-**Returns**
-
-* `OxLicense[]`
-
-## Ox.GetGroupActivePlayers [#oxgetgroupactiveplayers]
-
-Returns an array of all active players in the specified group.
-
-```lua
-Ox.GetGroupActivePlayers(groupName)
-```
-
-**Parameters**
-
-* groupName: `string`
-
-**Returns**
-
-* `number[]`
-
-## Ox.GetGroupActivePlayersByType [#oxgetgroupactiveplayersbytype]
-
-Returns an array of all active players aggregated from groups matching the specified type.
-
-```lua
-Ox.GetGroupActivePlayers(groupType)
-```
-
-**Parameters**
-
-* groupType: `string`
-
-**Returns**
-
-* `number[]`
-
-## Ox.BanUser [#oxbanuser]
-
-Bans a user from the server.
-
-```lua
-Ox.BanUser(userId, reason, hours)
-```
-
-**Parameters**
-
-* userId: `number`
-* reason?: `string`
-* hours?: `number`
-
-**Returns**
-
-* `boolean`
-
-## Ox.IsUserBanned [#oxisuserbanned]
-
-Checks if a user is currently banned and returns ban details if they are.
-
-```lua
-Ox.IsUserBanned(userId)
-```
-
-**Parameters**
-
-* userId: `number`
-
-**Returns**
-
-* `BanDetails` | `nil`
-  * reason: `string`
-  * banned\_at: `string`
-  * unban\_at: `string`
-  * userId: `number`
-  * token: `string`
-
-## Ox.UnbanUser [#oxunbanuser]
-
-Removes a ban from a user.
-
-```lua
-Ox.UnbanUser(userId)
-```
-
-**Parameters**
-
-* userId: `number`
-
-**Returns**
-
-* `boolean`
 
 
 # Functions (/docs/ox_doorlock/Client/functions)
@@ -7665,6 +7863,56 @@ end)
 ```
 
 
+# Client (/docs/ox_lib/DisableControls/Client)
+
+
+
+A centralized way to track and disable [game controls](https://docs.fivem.net/docs/game-references/controls/#controls).
+
+## lib.disableControls [#libdisablecontrols]
+
+Call on frame to disable all stored controls.
+
+```lua
+lib.disableControls()
+```
+
+## lib.disableControls:Add [#libdisablecontrolsadd]
+
+Adds the specified control(s) to the stored list.\
+If the control is already being tracked, the stored counter will be incremented.
+
+```lua
+lib.disableControls:Add(...)
+```
+
+* vararg: `number` or `number[]`
+  * Control(s) to add a stored count of
+
+## lib.disableControls:Remove [#libdisablecontrolsremove]
+
+Removes the specified control(s) from the stored list.\
+If the stored counter for a given control is greater than one, the stored counter will be decremented.
+
+```lua
+lib.disableControls:Remove(...)
+```
+
+* vararg: `number` or `number[]`
+  * Control(s) to remove a stored count of
+
+## lib.disableControls:Clear [#libdisablecontrolsclear]
+
+Clears the stored counter(s) for the specified control(s).
+
+```lua
+lib.disableControls:Clear(...)
+```
+
+* vararg: `number` or `number[]`
+  * Control(s) to clear out from being tracked
+
+
 # Server (/docs/ox_lib/Cron/Server)
 
 
@@ -7722,56 +7970,6 @@ Return:
 * task: `OxTask`
 
 
-# Client (/docs/ox_lib/DisableControls/Client)
-
-
-
-A centralized way to track and disable [game controls](https://docs.fivem.net/docs/game-references/controls/#controls).
-
-## lib.disableControls [#libdisablecontrols]
-
-Call on frame to disable all stored controls.
-
-```lua
-lib.disableControls()
-```
-
-## lib.disableControls:Add [#libdisablecontrolsadd]
-
-Adds the specified control(s) to the stored list.\
-If the control is already being tracked, the stored counter will be incremented.
-
-```lua
-lib.disableControls:Add(...)
-```
-
-* vararg: `number` or `number[]`
-  * Control(s) to add a stored count of
-
-## lib.disableControls:Remove [#libdisablecontrolsremove]
-
-Removes the specified control(s) from the stored list.\
-If the stored counter for a given control is greater than one, the stored counter will be decremented.
-
-```lua
-lib.disableControls:Remove(...)
-```
-
-* vararg: `number` or `number[]`
-  * Control(s) to remove a stored count of
-
-## lib.disableControls:Clear [#libdisablecontrolsclear]
-
-Clears the stored counter(s) for the specified control(s).
-
-```lua
-lib.disableControls:Clear(...)
-```
-
-* vararg: `number` or `number[]`
-  * Control(s) to clear out from being tracked
-
-
 # Shared (/docs/ox_lib/GetClosestObject/Shared)
 
 
@@ -7793,30 +7991,6 @@ lib.getClosestObject(coords, maxDistance)
 Return:
 
 * object?: `number`
-* coords?: `vector3`
-
-
-# Shared (/docs/ox_lib/GetClosestPed/Shared)
-
-
-
-## lib.getClosestPed [#libgetclosestped]
-
-Get the ped handle and coords of the closest ped to a set of coordinates.
-
-```lua
-lib.getClosestPed(coords, maxDistance)
-```
-
-* coords: `vector3`
-  * The coords to check from.
-* maxDistance?: `number`
-  * The max distance to check.
-  * Default: `2.0`
-
-Return:
-
-* ped?: `number`
 * coords?: `vector3`
 
 
@@ -7876,6 +8050,30 @@ Return:
 * playerCoords?: `vector3`
 
 
+# Shared (/docs/ox_lib/GetClosestPed/Shared)
+
+
+
+## lib.getClosestPed [#libgetclosestped]
+
+Get the ped handle and coords of the closest ped to a set of coordinates.
+
+```lua
+lib.getClosestPed(coords, maxDistance)
+```
+
+* coords: `vector3`
+  * The coords to check from.
+* maxDistance?: `number`
+  * The max distance to check.
+  * Default: `2.0`
+
+Return:
+
+* ped?: `number`
+* coords?: `vector3`
+
+
 # Shared (/docs/ox_lib/GetClosestVehicle/Shared)
 
 
@@ -7926,6 +8124,52 @@ Returns:
 * fileCount: `number`
 
 
+# Shared (/docs/ox_lib/GetNearbyObjects/Shared)
+
+
+
+## lib.getNearbyObjects [#libgetnearbyobjects]
+
+Get the object handle and coords of all objects within range of a set of coordinates.
+
+```lua
+lib.getNearbyObjects(coords, maxDistance)
+```
+
+* coords: `vector3`
+  * The coords to check from.
+* maxDistance?: `number`
+  * The max distance to check.
+  * Default: `2.0`
+
+Return:
+
+* objects: `{ object: number, coords: vector3 }[]`
+
+
+# Shared (/docs/ox_lib/GetNearbyPeds/Shared)
+
+
+
+## lib.getNearbyPeds [#libgetnearbypeds]
+
+Get the ped handle and coords of all peds within range of a set of coordinates.
+
+```lua
+lib.getNearbyPeds(coords, maxDistance)
+```
+
+* coords: `vector3`
+  * The coords to check from.
+* maxDistance?: `number`
+  * The max distance to check.
+  * Default: `2.0`
+
+Return:
+
+* peds: `{ ped: number, coords: vector3 }[]`
+
+
 # Shared (/docs/ox_lib/GetNearbyPlayers/Shared)
 
 
@@ -7950,29 +8194,6 @@ lib.getNearbyPlayers(coords, maxDistance, includePlayer)
 Return:
 
 * players: `{ id: number, ped: number, coords: vector3 }[]`
-
-
-# Shared (/docs/ox_lib/GetNearbyObjects/Shared)
-
-
-
-## lib.getNearbyObjects [#libgetnearbyobjects]
-
-Get the object handle and coords of all objects within range of a set of coordinates.
-
-```lua
-lib.getNearbyObjects(coords, maxDistance)
-```
-
-* coords: `vector3`
-  * The coords to check from.
-* maxDistance?: `number`
-  * The max distance to check.
-  * Default: `2.0`
-
-Return:
-
-* objects: `{ object: number, coords: vector3 }[]`
 
 
 # Shared (/docs/ox_lib/Grid/Shared)
@@ -8057,185 +8278,6 @@ lib.grid.removeEntry(entry)
 **Returns:**
 
 * success: `boolean`
-
-
-# Shared (/docs/ox_lib/GetNearbyPeds/Shared)
-
-
-
-## lib.getNearbyPeds [#libgetnearbypeds]
-
-Get the ped handle and coords of all peds within range of a set of coordinates.
-
-```lua
-lib.getNearbyPeds(coords, maxDistance)
-```
-
-* coords: `vector3`
-  * The coords to check from.
-* maxDistance?: `number`
-  * The max distance to check.
-  * Default: `2.0`
-
-Return:
-
-* peds: `{ ped: number, coords: vector3 }[]`
-
-
-# Shared (/docs/ox_lib/Locale/Shared)
-
-
-
-Allows servers to set a preferred language and attempt to load locale files in any resources using the module.
-Locale files should use the [ISO Language Code](http://www.lingoes.net/en/translator/langcode.htm) and be saved as `./locales/langcode.json`
-
-## Setup [#setup]
-
-To change the preferred language from English, add the convar to your server.cfg and change `en` to the desired language code.
-
-```yaml
-setr ox:locale en
-```
-
-Create a locales directory and a file for your language.
-
-```json filename="locales/en.json"
-{
-  "grand_theft_auto": "grand theft auto",
-  "male": "male",
-  "female": "female",
-  "suspect_sex": "suspect is %s"
-}
-```
-
-```json filename="locales/fr.json"
-{
-  "grand_theft_auto": "vol de voiture",
-  "male": "homme",
-  "female": "femme",
-  "suspect_sex": "le suspect est %s"
-}
-```
-
-```lua filename="fxmanifest.lua"
-files {
-  'locales/*.json'
-}
-```
-
-## Usage [#usage]
-
-Initialise the locale module in your resource (once).
-
-<Tabs items="[&#x22;Lua&#x22;, &#x22;JS&#x22;]">
-  <Tab>
-    ```lua
-    lib.locale()
-    ```
-  </Tab>
-
-  <Tab>
-    ```ts
-    import {initLocale} from '@overextended/ox_lib/shared'
-
-    initLocale()
-
-    ```
-  </Tab>
-</Tabs>
-
-Format your strings with the new locale global.
-Additional arguments can be sent to format the locale output.
-
-<Tabs items="['Lua', 'JS']">
-  <Tab>
-    ```lua
-    locale(str, ...)
-    ```
-  </Tab>
-
-  <Tab>
-    ```ts
-    import { locale } from '@overextended/ox_lib/shared'
-
-    locale(str, ...)
-    ```
-  </Tab>
-</Tabs>
-
-* str: `string`
-* vararg?: `string` or `number`
-
-<u>
-  **Example**
-</u>
-
-<Tabs items="['Lua', 'JS']">
-  <Tab>
-    ```lua
-    -- Load the locale module
-    lib.locale()
-
-    SetInterval(function()
-        print(locale('grand_theft_auto'))
-        print(locale('suspect_sex', locale('male')))
-    end, 5000)
-    ```
-  </Tab>
-
-  <Tab>
-    ```ts
-    import { initLocale, locale } from '@overextended/ox_lib/shared
-
-    // Load the locale module
-    initLocale()
-
-    setInterval(() => {
-      console.log(locale('grand_theft_auto'))
-      console.log(locale('suspect_sex', locale('male')))
-    }, 5000)
-    ```
-  </Tab>
-</Tabs>
-
-## Phrases [#phrases]
-
-You can create a locale string that references other locales to construct a phrase, rather than calling locale multiple times.
-
-```json
-{
-  "hello": "hello %s",
-  "my_name_is": "my name is %s",
-  "hello_my_name_is": "${hello}! ${my_name_is}."
-}
-```
-
-<Tabs items="['Lua', 'JS']">
-  <Tab>
-    ```lua
-    print(locale('hello_my_name_is', 'doka', 'linden'))
-    ```
-  </Tab>
-
-  <Tab>
-    ```ts
-    import { locale } from '@overextended/ox_lib/shared'
-
-    console.log(locale('hello_my_name_is', 'doka', 'linden'))
-    ```
-  </Tab>
-</Tabs>
-
-## lib.getLocale [#libgetlocale]
-
-Gets a locale string from another resource and adds it to the dict.
-
-```lua
-lib.getLocale(resource, key)
-```
-
-* resource: `string`
-* key: `string`
 
 
 # Server (/docs/ox_lib/Logger/Server)
@@ -8417,6 +8459,249 @@ set ox:logger "loki"
 set loki:user "<insert your user>"
 set loki:password "<insert the api key or password>"
 set loki:endpoint "<insert loki url without http:// or https://>"
+```
+
+
+# Shared (/docs/ox_lib/Locale/Shared)
+
+
+
+Allows servers to set a preferred language and attempt to load locale files in any resources using the module.
+Locale files should use the [ISO Language Code](http://www.lingoes.net/en/translator/langcode.htm) and be saved as `./locales/langcode.json`
+
+## Setup [#setup]
+
+To change the preferred language from English, add the convar to your server.cfg and change `en` to the desired language code.
+
+```yaml
+setr ox:locale en
+```
+
+Create a locales directory and a file for your language.
+
+```json filename="locales/en.json"
+{
+  "grand_theft_auto": "grand theft auto",
+  "male": "male",
+  "female": "female",
+  "suspect_sex": "suspect is %s"
+}
+```
+
+```json filename="locales/fr.json"
+{
+  "grand_theft_auto": "vol de voiture",
+  "male": "homme",
+  "female": "femme",
+  "suspect_sex": "le suspect est %s"
+}
+```
+
+```lua filename="fxmanifest.lua"
+files {
+  'locales/*.json'
+}
+```
+
+## Usage [#usage]
+
+Initialise the locale module in your resource (once).
+
+<Tabs items="[&#x22;Lua&#x22;, &#x22;JS&#x22;]">
+  <Tab>
+    ```lua
+    lib.locale()
+    ```
+  </Tab>
+
+  <Tab>
+    ```ts
+    import {initLocale} from '@overextended/ox_lib/shared'
+
+    initLocale()
+
+    ```
+  </Tab>
+</Tabs>
+
+Format your strings with the new locale global.
+Additional arguments can be sent to format the locale output.
+
+<Tabs items="['Lua', 'JS']">
+  <Tab>
+    ```lua
+    locale(str, ...)
+    ```
+  </Tab>
+
+  <Tab>
+    ```ts
+    import { locale } from '@overextended/ox_lib/shared'
+
+    locale(str, ...)
+    ```
+  </Tab>
+</Tabs>
+
+* str: `string`
+* vararg?: `string` or `number`
+
+<u>
+  **Example**
+</u>
+
+<Tabs items="['Lua', 'JS']">
+  <Tab>
+    ```lua
+    -- Load the locale module
+    lib.locale()
+
+    SetInterval(function()
+        print(locale('grand_theft_auto'))
+        print(locale('suspect_sex', locale('male')))
+    end, 5000)
+    ```
+  </Tab>
+
+  <Tab>
+    ```ts
+    import { initLocale, locale } from '@overextended/ox_lib/shared
+
+    // Load the locale module
+    initLocale()
+
+    setInterval(() => {
+      console.log(locale('grand_theft_auto'))
+      console.log(locale('suspect_sex', locale('male')))
+    }, 5000)
+    ```
+  </Tab>
+</Tabs>
+
+## Phrases [#phrases]
+
+You can create a locale string that references other locales to construct a phrase, rather than calling locale multiple times.
+
+```json
+{
+  "hello": "hello %s",
+  "my_name_is": "my name is %s",
+  "hello_my_name_is": "${hello}! ${my_name_is}."
+}
+```
+
+<Tabs items="['Lua', 'JS']">
+  <Tab>
+    ```lua
+    print(locale('hello_my_name_is', 'doka', 'linden'))
+    ```
+  </Tab>
+
+  <Tab>
+    ```ts
+    import { locale } from '@overextended/ox_lib/shared'
+
+    console.log(locale('hello_my_name_is', 'doka', 'linden'))
+    ```
+  </Tab>
+</Tabs>
+
+## lib.getLocale [#libgetlocale]
+
+Gets a locale string from another resource and adds it to the dict.
+
+```lua
+lib.getLocale(resource, key)
+```
+
+* resource: `string`
+* key: `string`
+
+
+# Client (/docs/ox_lib/Marker/Client)
+
+
+
+## lib.marker [#libmarker]
+
+Simple way to create markers
+
+## Marker Class [#marker-class]
+
+A table representing a marker with the following properties.
+
+* type: `number` or `string`
+  * This field accepts either a numerical value representing the marker ID or a string containing the name of a marker as documented on [FiveM Docs](https://docs.fivem.net/docs/game-references/markers/).
+* coords?: `vector3`
+* width?: `number`
+* height?: `number`
+* color?: `{ r: number, g: number, b: number, a: number}`
+* direction?: `vector3`
+* rotation?: `vector3`
+
+## lib.marker.new [#libmarkernew]
+
+```lua
+lib.marker.new(options)
+```
+
+* Returns: `Marker`
+
+### Usage Example [#usage-example]
+
+```lua
+local marker = lib.marker.new({
+	type = 1,
+	coords = GetEntityCoords(cache.ped),
+	color = { r = 255, g = 0, b = 0, a = 200 },
+})
+
+Citizen.CreateThread(function()
+	while true do
+		marker:draw()
+
+		Citizen.Wait(1)
+	end
+end)
+```
+
+### Interactive Example [#interactive-example]
+
+```lua
+
+local center = vec3(430.452759, -1026.108032, 27.846140)
+local uiText = "Press [E] to get notified"
+
+local point = lib.points.new({
+  coords = center,
+  distance = 20,
+})
+
+local marker = lib.marker.new({
+  coords = center,
+  type = 1,
+})
+
+function point:nearby()
+  marker:draw()
+
+  if self.currentDistance < 1.5 then
+    if not lib.isTextUIOpen() then
+      lib.showTextUI("Press [E] to get notified")
+    end
+
+    if IsControlJustPressed(0, 51) then
+      lib.notify({
+        description = "Hello, World!"
+      })
+    end
+  else
+  local isOpen, currentText = lib.isTextUIOpen()
+    if isOpen and currentText == uiText then
+      lib.hideTextUI()
+    end
+  end
+end
 ```
 
 
@@ -8656,93 +8941,6 @@ lib.playAnim(ped, animDictionary, animationName, blendInSpeed, blendOutSpeed, du
 * overrideCloneUpdate?: `boolean`
   * When true, other clients can't see the animation playing on the ped, even if the ped is not the client itself.
   * Default: `false`
-
-
-# Client (/docs/ox_lib/Marker/Client)
-
-
-
-## lib.marker [#libmarker]
-
-Simple way to create markers
-
-## Marker Class [#marker-class]
-
-A table representing a marker with the following properties.
-
-* type: `number` or `string`
-  * This field accepts either a numerical value representing the marker ID or a string containing the name of a marker as documented on [FiveM Docs](https://docs.fivem.net/docs/game-references/markers/).
-* coords?: `vector3`
-* width?: `number`
-* height?: `number`
-* color?: `{ r: number, g: number, b: number, a: number}`
-* direction?: `vector3`
-* rotation?: `vector3`
-
-## lib.marker.new [#libmarkernew]
-
-```lua
-lib.marker.new(options)
-```
-
-* Returns: `Marker`
-
-### Usage Example [#usage-example]
-
-```lua
-local marker = lib.marker.new({
-	type = 1,
-	coords = GetEntityCoords(cache.ped),
-	color = { r = 255, g = 0, b = 0, a = 200 },
-})
-
-Citizen.CreateThread(function()
-	while true do
-		marker:draw()
-
-		Citizen.Wait(1)
-	end
-end)
-```
-
-### Interactive Example [#interactive-example]
-
-```lua
-
-local center = vec3(430.452759, -1026.108032, 27.846140)
-local uiText = "Press [E] to get notified"
-
-local point = lib.points.new({
-  coords = center,
-  distance = 20,
-})
-
-local marker = lib.marker.new({
-  coords = center,
-  type = 1,
-})
-
-function point:nearby()
-  marker:draw()
-
-  if self.currentDistance < 1.5 then
-    if not lib.isTextUIOpen() then
-      lib.showTextUI("Press [E] to get notified")
-    end
-
-    if IsControlJustPressed(0, 51) then
-      lib.notify({
-        description = "Hello, World!"
-      })
-    end
-  else
-  local isOpen, currentText = lib.isTextUIOpen()
-    if isOpen and currentText == uiText then
-      lib.hideTextUI()
-    end
-  end
-end
-```
 
 
 # Shared (/docs/ox_lib/Print/Shared)
@@ -8988,6 +9186,97 @@ print('Loaded events')
 {
   "disconnect": "onPlayerDropped"
 }
+```
+
+
+# Client (/docs/ox_lib/Scaleform/Client)
+
+
+
+## lib.scaleform:new [#libscaleformnew]
+
+Constructs a new instance of the scaleform class.
+
+```lua
+lib.scaleform:new(data)
+```
+
+* data: `table | string`
+  * name: `string`
+  * fullScreen?: `boolean`
+  * x?: `number`
+  * y?: `number`
+  * width?: `number`
+  * height?: `number`
+  * renderTarget?: `table`
+    * name: `string`
+    * model: `string | number`
+
+Returns:
+
+* scaleform: `Scaleform`
+
+  * scaleform: `number`
+  * draw: `boolean`
+  * target: `number`
+  * targetName: `string`
+  * sfHandle?: `number`
+  * fullScreen: `boolean`
+
+  Methods:
+
+  * callMethod: `function`(name: `string`, args: `(number | string | boolean)[]`, returnValue?: `string`)
+  * setFullScreen: `function`(isFullscreen: `boolean`)
+  * setProperties: `function`(x: `number`, y: `number`, width: `number`, height: `number`)
+  * setRenderTarget: `function`(name: `string`, model: `string | number`)
+  * isDrawing: `function`
+  * draw: `function`
+  * startDrawing: `function`
+  * stopDrawing: `function`
+  * dispose: `function`
+
+### Usage Example [#usage-example]
+
+```lua
+local scaleform = lib.scaleform:new({
+  name = 'scaleform',
+  fullScreen = boolean,
+  x = 1.0,
+  y = 1.0,
+  width = 2.0,
+  height = 2.0,
+  renderTarget = {
+    name = 'target',
+    model = `model_name`
+  }
+})
+
+-- Call a Scaleform Method
+scaleform:callMethod('method', { 1, 2, 3 })
+
+-- Set Fullscreen Scaleform
+scaleform:setFullScreen(false)
+
+-- Set Scaleform Properties (x, y, width, height)
+scaleform:setProperties(1.0, 1.0, 2.0, 2.0)
+
+-- Set Scaleform Render Target
+scaleform:setRenderTarget('target', `model_name`)
+
+-- Get Drawing State
+local state = scaleform:isDrawing()
+
+-- Draw
+scaleform:draw()
+
+-- Start Drawing
+scaleform:startDrawing()
+
+-- Stop Drawing
+scaleform:stopDrawing()
+
+-- Dispose of Scaleform
+scaleform:dispose()
 ```
 
 
@@ -9781,97 +10070,6 @@ Return:
 * isFrozen: `boolean`
 
 
-# Client (/docs/ox_lib/Scaleform/Client)
-
-
-
-## lib.scaleform:new [#libscaleformnew]
-
-Constructs a new instance of the scaleform class.
-
-```lua
-lib.scaleform:new(data)
-```
-
-* data: `table | string`
-  * name: `string`
-  * fullScreen?: `boolean`
-  * x?: `number`
-  * y?: `number`
-  * width?: `number`
-  * height?: `number`
-  * renderTarget?: `table`
-    * name: `string`
-    * model: `string | number`
-
-Returns:
-
-* scaleform: `Scaleform`
-
-  * scaleform: `number`
-  * draw: `boolean`
-  * target: `number`
-  * targetName: `string`
-  * sfHandle?: `number`
-  * fullScreen: `boolean`
-
-  Methods:
-
-  * callMethod: `function`(name: `string`, args: `(number | string | boolean)[]`, returnValue?: `string`)
-  * setFullScreen: `function`(isFullscreen: `boolean`)
-  * setProperties: `function`(x: `number`, y: `number`, width: `number`, height: `number`)
-  * setRenderTarget: `function`(name: `string`, model: `string | number`)
-  * isDrawing: `function`
-  * draw: `function`
-  * startDrawing: `function`
-  * stopDrawing: `function`
-  * dispose: `function`
-
-### Usage Example [#usage-example]
-
-```lua
-local scaleform = lib.scaleform:new({
-  name = 'scaleform',
-  fullScreen = boolean,
-  x = 1.0,
-  y = 1.0,
-  width = 2.0,
-  height = 2.0,
-  renderTarget = {
-    name = 'target',
-    model = `model_name`
-  }
-})
-
--- Call a Scaleform Method
-scaleform:callMethod('method', { 1, 2, 3 })
-
--- Set Fullscreen Scaleform
-scaleform:setFullScreen(false)
-
--- Set Scaleform Properties (x, y, width, height)
-scaleform:setProperties(1.0, 1.0, 2.0, 2.0)
-
--- Set Scaleform Render Target
-scaleform:setRenderTarget('target', `model_name`)
-
--- Get Drawing State
-local state = scaleform:isDrawing()
-
--- Draw
-scaleform:draw()
-
--- Start Drawing
-scaleform:startDrawing()
-
--- Stop Drawing
-scaleform:stopDrawing()
-
--- Dispose of Scaleform
-scaleform:dispose()
-```
-
-
 # Shared (/docs/ox_lib/Timer/Shared)
 
 
@@ -10209,33 +10407,6 @@ TriggerClientEvent('ox_lib:setVehicleProperties', entityOwner, vehNetId, data)
 * bulletProofTyres?: `boolean`
 
 
-# Shared (/docs/ox_lib/WaitFor/Shared)
-
-
-
-## lib.waitFor [#libwaitfor]
-
-Calls a function repeatedly until it receives a non-nil value, or it times out.\
-The function result is then returned.
-
-```lua
-lib.waitFor(cb, errMessage, timeout)
-```
-
-* cb: `function`
-  * A function to call each frame.
-* errMessage?: `string`
-  * The error message to display if the function times out.
-* timeout?: `number | false`
-  * The duration to run the function for, defaulting to 1000ms, unless set to `false`.
-
-```lua
-local value --[['abc']] = lib.waitFor(function()
-    if math.random(0, 1) == 1 then return 'abc' end
-end)
-```
-
-
 # Server (/docs/ox_lib/Version/Server)
 
 
@@ -10299,6 +10470,33 @@ lib.checkDependency(resource, version)
     ```
   </Tab>
 </Tabs>
+
+
+# Shared (/docs/ox_lib/WaitFor/Shared)
+
+
+
+## lib.waitFor [#libwaitfor]
+
+Calls a function repeatedly until it receives a non-nil value, or it times out.\
+The function result is then returned.
+
+```lua
+lib.waitFor(cb, errMessage, timeout)
+```
+
+* cb: `function`
+  * A function to call each frame.
+* errMessage?: `string`
+  * The error message to display if the function times out.
+* timeout?: `number | false`
+  * The duration to run the function for, defaulting to 1000ms, unless set to `false`.
+
+```lua
+local value --[['abc']] = lib.waitFor(function()
+    if math.random(0, 1) == 1 then return 'abc' end
+end)
+```
 
 
 # Shared (/docs/ox_lib/Zones/Shared)
