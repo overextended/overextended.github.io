@@ -6,17 +6,13 @@
 
 A structured logging interface for recording messages, tracking events, and debugging issues. Supports multiple severity levels and optional metadata to provide additional context, including player information.
 
-<Tabs groupId="language" items="['Lua', 'TypeScript']">
+<Tabs groupId="language" items="[&#x22;Lua&#x22;, &#x22;TypeScript&#x22;]">
   <Tab>
-    ```lua
-    local logger = require 'Ox.Logger'
-    ```
+    `lua local logger = require 'Ox.Logger' `
   </Tab>
 
   <Tab>
-    ```ts
-    import { logger } from '@overextended/ox_lib/server
-    ```
+    `ts import {logger} from '@overextended/ox_lib/server `
   </Tab>
 </Tabs>
 
@@ -50,15 +46,15 @@ Configure and manage logging providers to control where logs are sent and how th
 
 Missing a provider? You can recommend or even provide a new one [here](https://github.com/overextended/ox_lib/tree/main/resource/logger).
 
-## Fivemanage [#fivemanage]
+## Arkser [#arkser]
 
-[Fivemanage](https://refer.fivemanage.com/overextended) is an easy-to-use, all-in-one SaaS for game servers that provides logging.
+[Arkser](https://refer.arkser.com/ox) is an easy-to-use, all-in-one SaaS for game servers that provides logging.
 
 <div className="fd-steps">
   <div className="fd-step">
     ### Create an account [#create-an-account-step]
 
-    Sign up at [Fivemanage](https://refer.fivemanage.com/overextended).
+    Sign up at [Arker](https://refer.arkser.com/ox).
 
     <div className="fd-steps">
       <div className="fd-step">
